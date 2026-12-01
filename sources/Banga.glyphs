@@ -2,14 +2,7 @@
 .appVersion = "4108";
 .formatVersion = 3;
 DisplayStrings = (
-"Banga
-/hyphen.case S
-TEHLODIV 
-x-
-x-
-TEHE
-Dre'Quan
-XDIV ",
+"Ɲɲn",
 "/Cacute.loclPLK/Nacute.loclPLK/Oacute.loclPLK/Sacute.loclPLK/Zacute.loclPLK/cacute.loclPLK/nacute.loclPLK/oacute.loclPLK/sacute.loclPLK/zacute.loclPLK/acutecomb.loclPLK",
 "ĆŃÓŚŹ/acutecomb.case.loclPLK/Cacute.loclPLK/Nacute.loclPLK/Oacute.loclPLK/Sacute.loclPLK/Zacute.loclPLK 
 ćńóśź/acutecomb.loclPLK/cacute.loclPLK/nacute.loclPLK/oacute.loclPLK/sacute.loclPLK/zacute.loclPLK 
@@ -29,7 +22,8 @@ Shaper didn't attach uni0328 to uni0190 when shaping the text 'Ɛ̨́'
 Shaper didn't attach uni0328 to uni0254 when shaping the text 'ɔ̨'
 Shaper didn't attach uni0328 to uni0186 when shaping the text 'Ɔ̨'
 Shaper didn't attach uni0328 to uni0254 when shaping the text 'ɔ̨́'
-Shaper didn't attach uni0328 to uni0186 when shaping the text 'Ɔ̨́'",
+Shaper didn't attach uni0328 to uni0186 when shaping the text 'Ɔ̨́'
+urur",
 "Ɐ/Aturned_gravecomb/Aturned_acutecomb/Aturned_circumflexcomb ɐ/aturned_gravecomb/aturned_acutecomb/aturned_circumflexcomb ⒶⓐaⒶ©ⓐ",
 "bƂƃB",
 "BƂɓƃʊ̌",
@@ -20309,9 +20303,19 @@ unicode = 504;
 {
 glyphname = Nhookleft;
 kernRight = KO_H;
-lastChange = "2026-06-14 22:20:33 +0000";
+lastChange = "2026-12-01 22:34:09 +0000";
 layers = (
 {
+anchors = (
+{
+name = bottom;
+pos = (387,0);
+},
+{
+name = top;
+pos = (387,760);
+}
+);
 layerId = m01;
 shapes = (
 {
@@ -20343,6 +20347,16 @@ nodes = (
 width = 773;
 },
 {
+anchors = (
+{
+name = bottom;
+pos = (414,0);
+},
+{
+name = top;
+pos = (414,760);
+}
+);
 layerId = "7F4E18E3-41A5-4521-AA8A-AE39B7B68B38";
 shapes = (
 {
@@ -70241,9 +70255,15 @@ unicode = 505;
 glyphname = nhookleft;
 kernLeft = KO_n;
 kernRight = KO_n;
-lastChange = "2026-06-14 22:20:33 +0000";
+lastChange = "2026-12-01 22:34:33 +0000";
 layers = (
 {
+anchors = (
+{
+name = top;
+pos = (344,550);
+}
+);
 layerId = m01;
 shapes = (
 {
@@ -70284,6 +70304,12 @@ nodes = (
 width = 639;
 },
 {
+anchors = (
+{
+name = top;
+pos = (356,572);
+}
+);
 layerId = "7F4E18E3-41A5-4521-AA8A-AE39B7B68B38";
 shapes = (
 {

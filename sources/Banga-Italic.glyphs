@@ -27,7 +27,8 @@ Shaper didn't attach uni0328 to uni0186 when shaping the text 'Ɔ̨́'",
 a,
 "Ɐ/Aturned_gravecomb/Aturned_acutecomb/Aturned_circumflexcomb ɐ/aturned_gravecomb/aturned_acutecomb/aturned_circumflexcomb Ⓐ©ⓐ",
 "Ʊʊə̨",
-"AĄ"
+"AĄ",
+"Ɲɲn"
 );
 axes = (
 {
@@ -26601,9 +26602,19 @@ unicode = 504;
 {
 glyphname = Nhookleft;
 kernRight = KO_H;
-lastChange = "2026-06-14 22:48:42 +0000";
+lastChange = "2026-12-01 22:34:57 +0000";
 layers = (
 {
+anchors = (
+{
+name = bottom;
+pos = (374,0);
+},
+{
+name = top;
+pos = (481,760);
+}
+);
 background = {
 shapes = (
 {
@@ -26720,6 +26731,16 @@ italify.stemId = (
 width = 827;
 },
 {
+anchors = (
+{
+name = bottom;
+pos = (348,0);
+},
+{
+name = top;
+pos = (455,760);
+}
+);
 background = {
 shapes = (
 {
@@ -89645,9 +89666,15 @@ unicode = 505;
 glyphname = nhookleft;
 kernLeft = KO_n;
 kernRight = KO_n;
-lastChange = "2026-06-14 22:48:42 +0000";
+lastChange = "2026-12-01 22:35:15 +0000";
 layers = (
 {
+anchors = (
+{
+name = top;
+pos = (389,572);
+}
+);
 background = {
 shapes = (
 {
@@ -89726,6 +89753,12 @@ nodes = (
 width = 675;
 },
 {
+anchors = (
+{
+name = top;
+pos = (373,550);
+}
+);
 background = {
 shapes = (
 {
