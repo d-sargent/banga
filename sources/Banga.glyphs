@@ -8,7 +8,7 @@ DisplayStrings = (
 ćńóśź/acutecomb.loclPLK/cacute.loclPLK/nacute.loclPLK/oacute.loclPLK/sacute.loclPLK/zacute.loclPLK 
 
 ć/cacute.loclPLK  ",
-"/acutecomb.loclPLK/acutecomb.case.loclPLK",
+"RIɪʀ",
 "ʃfſ",
 "ŋ
 Shaper didn't attach uni0328 to uni0259 when shaping the text 'ə̨'
@@ -35988,6 +35988,109 @@ L = smallcaps;
 R = smallcaps;
 };
 };
+},
+{
+glyphname = Rsmall;
+lastChange = "2026-12-01 22:40:50 +0000";
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(276,230,l),
+(390,230,o),
+(453,294,o),
+(453,390,cs),
+(453,486,o),
+(382,550,o),
+(256,550,cs),
+(128,550,l),
+(128,504,l),
+(256,504,l),
+(350,504,o),
+(403,457,o),
+(403,390,cs),
+(403,323,o),
+(357,275,o),
+(276,275,cs),
+(132,275,l),
+(132,230,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(154,0,l),
+(154,550,l),
+(104,550,l),
+(104,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(493,0,l),
+(317,273,l),
+(258,273,l),
+(435,0,l)
+);
+}
+);
+width = 513;
+},
+{
+layerId = "7F4E18E3-41A5-4521-AA8A-AE39B7B68B38";
+shapes = (
+{
+closed = 1;
+nodes = (
+(331,150,l),
+(493,150,o),
+(594,231,o),
+(594,361,cs),
+(594,491,o),
+(493,572,o),
+(331,572,cs),
+(172,572,l),
+(172,422,l),
+(331,422,ls),
+(383,422,o),
+(415,398,o),
+(415,361,cs),
+(415,324,o),
+(383,300,o),
+(331,300,cs),
+(172,300,l),
+(172,150,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(248,0,l),
+(248,572,l),
+(72,572,l),
+(72,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(614,0,l),
+(464,248,l),
+(266,248,l),
+(410,0,l)
+);
+}
+);
+width = 629;
+}
+);
+metricLeft = "=R";
+metricRight = "=R";
+unicode = 640;
 },
 {
 glyphname = a;

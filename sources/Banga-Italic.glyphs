@@ -28,7 +28,7 @@ a,
 "Ɐ/Aturned_gravecomb/Aturned_acutecomb/Aturned_circumflexcomb ɐ/aturned_gravecomb/aturned_acutecomb/aturned_circumflexcomb Ⓐ©ⓐ",
 "Ʊʊə̨",
 "AĄ",
-"Ɲɲn"
+"Ɲʀɲn"
 );
 axes = (
 {
@@ -658,6 +658,15 @@ stemValues = (
 );
 userData = {
 GSCornerRadius = 80;
+GSSlanterCursivy = 8;
+GSSlanterCursivyContrastFactor = 0.5;
+GSSlanterCursivyDoContrast = 1;
+GSSlanterCursivyDoShape = 1;
+GSSlanterCursivyDoThickness = 1;
+GSSlanterCursivyShapeFactor = 0.5;
+GSSlanterCursivyThicknessFactor = 1;
+GSSlanterGeometric = 0;
+GSSlanterRotate = 0;
 KernOnIndependentPairs = (
 "i l",
 "n n"
@@ -804,6 +813,15 @@ stemValues = (
 );
 userData = {
 GSCornerRadius = 15;
+GSSlanterCursivy = 8;
+GSSlanterCursivyContrastFactor = 0.5;
+GSSlanterCursivyDoContrast = 1;
+GSSlanterCursivyDoShape = 1;
+GSSlanterCursivyDoThickness = 1;
+GSSlanterCursivyShapeFactor = 0.5;
+GSSlanterCursivyThicknessFactor = 1;
+GSSlanterGeometric = 0;
+GSSlanterRotate = 0;
 KernOnModels = (
 "A T",
 "F O",
@@ -48332,6 +48350,109 @@ L = smallcaps;
 R = smallcaps;
 };
 };
+},
+{
+glyphname = Rsmall;
+lastChange = "2026-12-01 22:45:53 +0000";
+layers = (
+{
+layerId = "B4C75F88-655D-485D-8998-9EA9ADCD3C4A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(273,230,l),
+(387,230,o),
+(456,289,o),
+(470,385,cs),
+(483,481,o),
+(417,550,o),
+(291,550,cs),
+(167,550,l),
+(161,504,l),
+(288,504,l),
+(382,504,o),
+(429,456,o),
+(420,389,cs),
+(411,322,o),
+(357,275,o),
+(276,275,cs),
+(133,275,l),
+(126,230,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(117,0,l),
+(194,550,l),
+(143,550,l),
+(66,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(456,0,l),
+(318,273,l),
+(259,273,l),
+(397,0,l)
+);
+}
+);
+width = 515;
+},
+{
+layerId = "A9EED669-7C58-48A5-820B-2329F31EDE9C";
+shapes = (
+{
+closed = 1;
+nodes = (
+(319,150,l),
+(481,150,o),
+(590,219,o),
+(606,350,cs),
+(622,480,o),
+(527,572,o),
+(365,572,cs),
+(212,572,l),
+(191,422,l),
+(354,422,ls),
+(406,422,o),
+(430,401,o),
+(425,364,cs),
+(420,327,o),
+(381,300,o),
+(329,300,cs),
+(174,300,l),
+(153,150,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(210,0,l),
+(290,572,l),
+(112,572,l),
+(32,0,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(576,0,l),
+(460,248,l),
+(261,248,l),
+(370,0,l)
+);
+}
+);
+width = 636;
+}
+);
+metricLeft = "=R";
+metricRight = "=R";
+unicode = 640;
 },
 {
 glyphname = a;
