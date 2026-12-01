@@ -46,6 +46,7 @@ Mosh pit photos used in promotional graphics taken by:
 
 **November 2026. Version 1.000**
 * Final adjustments in preparation for Google Fonts onboarding
+* Added additional localisation features
 
 **June 2026. Version 0.310**
 * [Latin M](https://github.com/koeberlin/Latin-Character-Sets) Character Set completed
