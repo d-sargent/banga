@@ -50,7 +50,7 @@ Mosh pit photos used in promotional graphics taken by:
 * Verified support for 893 languages through the [Google Fonts Shaperglot tool](https://googlefonts.github.io/shaperglot/)
 
 **June 2026. Version 0.310**
-* [Latin M](https://github.com/koeberlin/Latin-Character-Sets) Character Set completed
+* Christoph Koeberlin's [Latin M](https://github.com/koeberlin/Latin-Character-Sets) Character Set completed
 * Italic styles completed
 * Kerning added
 * Submitted to [Google Fonts](https://github.com/google/fonts/issues/10622#issue-4645311615) for consideration
