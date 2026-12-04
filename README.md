@@ -2,7 +2,7 @@
 
 _Banga_ is a low-contrast geometric sans serif designed for everyday use. With unexpected design features like the lightning-bolt-inspired lowercase g and tilde symbol, it balances corporate versatility with a rebellious edge, making it suitable for both professional and creative applications.
 
-Featuring six weights with matching italic styles, _Banga_ supports the full Google Fonts Latin Core, Plus, Vietnamese, African, Pan African, and Beyond Character Sets. It additionally supports all [Indigenous Australian languages](https://github.com/enabling-languages/australian_indigenous/wiki) and includes several Stylistic Sets for boring people.
+Featuring six weights with matching italic styles, _Banga_ includes the full Google Fonts Latin Core, Plus, Vietnamese, African, Pan African, and Beyond Character Sets. It supports 893 languages including all [Indigenous Australian languages](https://github.com/enabling-languages/australian_indigenous/wiki) and includes several Stylistic Sets for boring people.
 
 The design and proportions are loosely based on the American Type Founders typeface [Gothic No. 10](https://archive.org/details/ATF1893ClevelandSpecimen/mode/2up) distributed by the Cleveland Type Foundry (1893, p111). 
 
@@ -44,9 +44,10 @@ Mosh pit photos used in promotional graphics taken by:
 
 ## Changelog
 
-**November 2026. Version 1.000**
+**December 2026. Version 1.000**
 * Final adjustments in preparation for Google Fonts onboarding
 * Added additional localisation features
+* Verified support for 893 languages through the [Google Fonts Shaperglot tool](https://googlefonts.github.io/shaperglot/)
 
 **June 2026. Version 0.310**
 * [Latin M](https://github.com/koeberlin/Latin-Character-Sets) Character Set completed
