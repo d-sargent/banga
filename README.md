@@ -25,15 +25,15 @@ As a design practitioner, David is interested in how creative practice can engag
 
 ## Contributors
 
-Additional design advice as part of the _Type Masters_ program was provided by:
+Additional design advice as part of the [_Type Masters_](https://www.leinstertype.com/typemasters) program was provided by:
 
 * [Troy Leinster](https://www.leinstertype.com/typemasters)
 
 Assistance with the italic styles provided by:
 
-* [Sebastian Carewe](https://www.sebastiancarewe.com) and his _Italify_ algorithm
+* [Sebastian Carewe](https://www.sebastiancarewe.com) and [_Italify_](https://www.sebastiancarewe.com/italify/)
 
-Automation of some tasks handled by:
+Automation of kerning handled by:
 
 * [Kern On](https://kern-on.com) plugin by Tim Ahrens
 
@@ -50,7 +50,7 @@ Mosh pit photos used in promotional graphics taken by:
 * Verified support for 893 languages through the [Google Fonts Shaperglot tool](https://googlefonts.github.io/shaperglot/)
 
 **June 2026. Version 0.310**
-* [Latin M](https://github.com/koeberlin/Latin-Character-Sets) Character Set completed
+* Christoph Koeberlin's [Latin M](https://github.com/koeberlin/Latin-Character-Sets) Character Set completed
 * Italic styles completed
 * Kerning added
 * Submitted to [Google Fonts](https://github.com/google/fonts/issues/10622#issue-4645311615) for consideration
