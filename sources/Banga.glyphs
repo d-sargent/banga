@@ -1,14 +1,6 @@
 {
 .appVersion = "4108";
 .formatVersion = 3;
-DisplayStrings = (
-"",
-" 
-̧ /Aogonek.loclNAV  /Eogonek.loclNAV Ę /aogonek.loclNAV/ogonekcomb.e/eogonek.loclNAV ę
-",
-"̧Ç",
-"ę"
-);
 axes = (
 {
 name = Weight;
