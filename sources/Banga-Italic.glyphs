@@ -10,7 +10,7 @@ tag = wght;
 classes = (
 {
 automatic = 1;
-code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adblgrave Adieresis Adieresismacron Adotaccent Adotbelow Adotmacron Agrave Ahookabove Ainvertedbreve Alpha-latin Amacron Aogonek Aring Aringacute Aringbelow Astroke Atilde AE AEacute AEmacron B Bdotaccent Bdotbelow Beta-latin Bhook Bmacronbelow Bstroke C Cacute Ccaron Ccedilla Ccedillaacute Ccircumflex Cdotaccent Chi-latin Chook Cstroke D Eth Dcaron Dcedilla Dcircumflexbelow Dcroat Ddotaccent Ddotbelow Dhook Dmacronbelow Dtail E Eacute Ebreve Ecaron Ecedilla Ecedillabreve Ecircumflex Ecircumflexacute Ecircumflexbelow Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edblgrave Edieresis Edotaccent Edotbelow Egrave Ehookabove Einvertedbreve Emacron Emacronacute Emacrongrave Eogonek Eopen Esh Estroke Etilde Etildebelow Eturned Schwa Ezh Ezhcaron Ezhreversed F Fdotaccent Fhook G Gacute Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Ghook Glottalstopsmall Gmacron Gstroke H Hbar Hbrevebelow Hcaron Hcedilla Hcircumflex Hdieresis Hdotaccent Hdotbelow Heng Hhook Hturned I Iacute Ibreve Icapitalsmall Icaron Icircumflex Idblgrave Idieresis Idieresisacute Idotaccent Idotbelow Igrave Ihookabove Iinvertedbreve Imacron Iogonek Iota-latin Istroke Itilde Itildebelow IJ J Jacute Jcircumflex Jcrossedtail Jstroke K Kacute Kcaron Kcommaaccent Kdotbelow Khook Kmacronbelow Kstroke L Lacute Lbar Lbelt Lcaron Lcircumflexbelow Lcommaaccent Ldot Ldotbelow Ldotbelowmacron Ldoublebar Lmacronbelow Lmiddletilde Lslash M Macute Mdotaccent Mdotbelow Mturned N Nacute Ncaron Ncircumflexbelow Ncommaaccent Ndotaccent Ndotbelow Ngrave Nhookleft Nlongrightleg Nmacronbelow Ntilde Eng O OU Oacute Obarred Obreve Ocaron Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odblgrave Odieresis Odieresismacron Odotaccent Odotaccentmacron Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Oinvertedbreve Omacron Omacronacute Omacrongrave Omega-latin Oogonek Oogonekmacron Oopen Oslash Oslashacute Otilde Otildeacute Otildedieresis Otildemacron OE P Pacute Pdotaccent Phook Thorn Pstroke Q Qhooktail R Racute Rcaron Rcommaaccent Rdblgrave Rdotaccent Rdotbelow Rdotbelowmacron Rinvertedbreve Rmacronbelow Rstroke Rtail S Sacute Sacutedotaccent Saltillo Scaron Scarondotaccent Scedilla Scircumflex Scommaaccent Sdotaccent Sdotbelow Sdotbelowdotaccent Germandbls Sobliquestroke T Tbar Tcaron Tcedilla Tcircumflexbelow Tcommaaccent Tdiagonalstroke Tdotaccent Tdotbelow Thook Tmacronbelow Tretroflexhook U Uacute Ubar Ubreve Ucaron Ucircumflex Ucircumflexbelow Udblgrave Udieresis Udieresisacute Udieresisbelow Udieresiscaron Udieresisgrave Udieresismacron Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Uinvertedbreve Umacron Umacrondieresis Uogonek Upsilon-latin Uring Ustroke Utilde Utildeacute Utildebelow V Gamma-latin Vdotbelow Vhook Vtilde Vturned W Wacute Wcircumflex Wdieresis Wdotaccent Wdotbelow Wgrave Whook X Xdieresis Xdotaccent Y Yacute Ycircumflex Ydieresis Ydotaccent Ydotbelow Ygrave Yhook Yhookabove Ymacron Ystroke Ytilde Z Zacute Zcaron Zcircumflex Zdotaccent Zdotbelow Zmacronbelow Zstroke Eng.loclDAG Lcommaaccent.loclMAH Ncommaaccent.loclMAH Cacute.loclPLK Nacute.loclPLK Oacute.loclPLK Sacute.loclPLK Zacute.loclPLK Q.ss04 L_periodcentered.loclCAT";
+code = "A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adblgrave Adieresis Adieresismacron Adotaccent Adotbelow Adotmacron Agrave Ahookabove Ainvertedbreve Alpha-latin Amacron Aogonek Aring Aringacute Aringbelow Astroke Atilde Aturned Aturned_gravecomb Aturned_acutecomb Aturned_circumflexcomb AE AEacute AEmacron B Bdotaccent Bdotbelow Beta-latin Bhook Bmacronbelow Bstroke Btopbar C Cacute Ccaron Ccedilla Ccedillaacute Ccircumflex Cdotaccent Chi-latin Chook Cstroke D DZ DZcaron Eth Dcaron Dcedilla Dcircumflexbelow Dcroat Ddotaccent Ddotbelow Dhook Dmacronbelow Dshortstrokeoverlay Dtail Dz Dzcaron E Eacute Ebreve Ecaron Ecedilla Ecedillabreve Ecircumflex Ecircumflexacute Ecircumflexbelow Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edblgrave Edieresis Edotaccent Edotbelow Egrave Ehookabove Einvertedbreve Emacron Emacronacute Emacrongrave Eogonek Eopen Esh Estroke Etilde Etildebelow Eturned Schwa Ezh Ezhcaron Ezhreversed F Fdotaccent Fhook G Gacute Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent Ghook Glottalstopsmall Gmacron Gstroke H Hbar Hbrevebelow Hcaron Hcedilla Hcircumflex Hdieresis Hdotaccent Hdotbelow Heng Hhook Hturned I Iacute Ibreve Icapitalsmall Icaron Icircumflex Idblgrave Idieresis Idieresisacute Idotaccent Idotbelow Igrave Ihookabove Iinvertedbreve Imacron Iogonek Iota-latin Istroke Itilde Itildebelow IJ J Jacute Jcircumflex Jcrossedtail Jstroke K Kacute Kcaron Kcommaaccent Kdotbelow Khook Kmacronbelow Kstroke L Lacute Lambda-latin Lambdastroke-latin Lbar Lbelt Lcaron Lcircumflexbelow Lcommaaccent Ldot Ldotbelow Ldotbelowmacron Ldoublebar Lmacronbelow Lmiddletilde Lslash M Macute Mdotaccent Mdotbelow Mturned N Nacute Ncaron Ncircumflexbelow Ncommaaccent Ndotaccent Ndotbelow Ngrave Nhookleft Nlongrightleg Nmacronbelow Ntilde Eng O OU Oacute Obarred Obreve Ocaron Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odblgrave Odieresis Odieresismacron Odotaccent Odotaccentmacron Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Oinvertedbreve Omacron Omacronacute Omacrongrave Omega-latin Oogonek Oogonekmacron Oopen Oslash Oslashacute Otilde Otildeacute Otildedieresis Otildemacron OE P Pacute Pdotaccent Phook Thorn Pstroke Q Qhooktail R Racute Ramshorn Rcaron Rcommaaccent Rdblgrave Rdotaccent Rdotbelow Rdotbelowmacron Rinvertedbreve Rmacronbelow Rstroke Rtail S Sacute Sacutedotaccent Saltillo Scaron Scarondotaccent Scedilla Scircumflex Scommaaccent Sdotaccent Sdotbelow Sdotbelowdotaccent Germandbls Sobliquestroke Sslash T Tbar Tcaron Tcedilla Tcircumflexbelow Tcommaaccent Tdiagonalstroke Tdotaccent Tdotbelow Thook Tmacronbelow Tretroflexhook U Uacute Ubar Ubreve Ucaron Ucircumflex Ucircumflexbelow Udblgrave Udieresis Udieresisacute Udieresisbelow Udieresiscaron Udieresisgrave Udieresismacron Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Uinvertedbreve Umacron Umacrondieresis Uogonek Upsilon-latin Uring Ustroke Utilde Utildeacute Utildebelow V Gamma-latin Vdotbelow Vhook Vtilde Vturned W Wacute Wcircumflex Wdieresis Wdotaccent Wdotbelow Wgrave Whook X Xdieresis Xdotaccent Y Yacute Ycircumflex Ydieresis Ydotaccent Ydotbelow Ygrave Yhook Yhookabove Ymacron Ystroke Ytilde Z Zacute Zcaron Zcircumflex Zdotaccent Zdotbelow Zmacronbelow Zstroke Eng.locl Lcommaaccent.loclMAH Ncommaaccent.loclMAH Aogonek.loclNAV Eogonek.loclNAV Cacute.loclPLK Nacute.loclPLK Oacute.loclPLK Sacute.loclPLK Zacute.loclPLK Q.ss04 L_periodcentered.loclCAT Theta Lambda Chi";
 name = Uppercase;
 }
 );
@@ -109,6 +109,7 @@ feature ss01;
 feature ss02;
 feature ss03;
 feature ss04;
+feature ss05;
 ";
 tag = aalt;
 },
@@ -185,67 +186,51 @@ tag = ccmp;
 },
 {
 code = "script latn;
+	
+	language DAG DNK EWE FUL AFR AFK AKA AMH BMB GAD GAD HAU IBO KNR KIK RUA KON LIN LUB LUO MLG NDB BBR RUN SGO SNA SML SOT NSO SWA SWZ TGY TSG TNA VEN WLF XHS YBA ZUL;
+		sub Eng by Eng.locl;
 
-language DAG DNK EWE FUL AFR AFK AKA AMH BMB GAD GAD HAU IBO KNR KIK RUA KON LIN LUB LUO MLG NDB BBR RUN SGO SNA SML SOT NSO SWA SWZ TGY TSG TNA VEN WLF XHS YBA ZUL;
-lookup locl_latn_1 {
-	sub Eng by Eng.loclDAG;
-} locl_latn_1;
+	language MAH;
+		sub Lcommaaccent by Lcommaaccent.loclMAH;
+		sub Ncommaaccent by Ncommaaccent.loclMAH;
+		sub lcommaaccent by lcommaaccent.loclMAH;
+		sub ncommaaccent by ncommaaccent.loclMAH;
+		sub commaaccentcomb by commaaccentcomb.loclMAH;
 
-language MAH;
-lookup locl_latn_2 {
-	sub Lcommaaccent by Lcommaaccent.loclMAH;
-	sub Ncommaaccent by Ncommaaccent.loclMAH;
-	sub lcommaaccent by lcommaaccent.loclMAH;
-	sub ncommaaccent by ncommaaccent.loclMAH;
-	sub commaaccentcomb by commaaccentcomb.loclMAH;
-} locl_latn_2;
+	language NLD;
+		sub iacute j' by jacute;
+		sub Iacute J' by Jacute;
 
-language NLD;
-lookup locl_latn_3 {
-	sub iacute j' by jacute;
-	sub Iacute J' by Jacute;
-} locl_latn_3;
+	language PLK;
+		sub Cacute by Cacute.loclPLK;
+		sub Nacute by Nacute.loclPLK;
+		sub Oacute by Oacute.loclPLK;
+		sub Sacute by Sacute.loclPLK;
+		sub Zacute by Zacute.loclPLK;
+		sub cacute by cacute.loclPLK;
+		sub nacute by nacute.loclPLK;
+		sub oacute by oacute.loclPLK;
+		sub sacute by sacute.loclPLK;
+		sub zacute by zacute.loclPLK;
 
-language PLK;
-lookup locl_latn_4 {
-	sub Cacute by Cacute.loclPLK;
-	sub Nacute by Nacute.loclPLK;
-	sub Oacute by Oacute.loclPLK;
-	sub Sacute by Sacute.loclPLK;
-	sub Zacute by Zacute.loclPLK;
-	sub cacute by cacute.loclPLK;
-	sub nacute by nacute.loclPLK;
-	sub oacute by oacute.loclPLK;
-	sub sacute by sacute.loclPLK;
-	sub zacute by zacute.loclPLK;
-} locl_latn_4;
+	language NAV;
+		sub Aogonek by Aogonek.loclNAV;
+		sub Eogonek by Eogonek.loclNAV;
+		sub aogonek by aogonek.loclNAV;
+		sub eogonek by eogonek.loclNAV;
 
-language NAV;
-lookup locl_latn_5 {
-	sub Aogonek by Aogonek.loclNAV;
-	sub Eogonek by Eogonek.loclNAV;
-	sub aogonek by aogonek.loclNAV;
-	sub eogonek by eogonek.loclNAV;
-} locl_latn_5;
+	language CAT;
+		sub l periodcentered' l by periodcentered.loclCAT;
+		sub L periodcentered' L by periodcentered.loclCAT.case;
 
-language CAT;
-lookup puntvolat {
-	sub l periodcentered' l by periodcentered.loclCAT;
-	sub L periodcentered' L by periodcentered.loclCAT.case;
-} puntvolat;
+	language ROM MOL;
+		sub Scedilla by Scommaaccent;
+		sub scedilla by scommaaccent;
+		sub Tcedilla by Tcommaaccent;
+		sub tcedilla by tcommaaccent;
 
-language ROM MOL;
-lookup commaaccent {
-	sub Scedilla by Scommaaccent;
-	sub scedilla by scommaaccent;
-	sub Tcedilla by Tcommaaccent;
-	sub tcedilla by tcommaaccent;
-} commaaccent;
-
-language AZE CRT KAZ TAT TRK;
-lookup idotaccent {
-	sub i by idotaccent;
-} idotaccent;
+	language AZE CRT KAZ TAT TRK;
+		sub i by idotaccent;
 ";
 tag = locl;
 },
@@ -544,6 +529,16 @@ value = "Boring Q";
 }
 );
 tag = ss04;
+},
+{
+code = "sub Eng by Eng.locl;";
+labels = (
+{
+language = dflt;
+value = "Eng nj variation";
+}
+);
+tag = ss05;
 }
 );
 fontMaster = (
@@ -47958,10 +47953,10 @@ metricRight = "=Z";
 unicode = 437;
 },
 {
-glyphname = Eng.loclDAG;
+glyphname = Eng.locl;
 kernLeft = KO_N;
 kernRight = KO_H;
-lastChange = "2026-06-14 22:48:42 +0000";
+lastChange = "2026-12-08 03:56:15 +0000";
 layers = (
 {
 anchors = (
