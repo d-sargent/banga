@@ -91,3 +91,4 @@ vharfbuzz==0.3.1
 vttLib==0.12.1
 youseedee==0.7.0
 zopfli==0.4.3
+diffenator2
