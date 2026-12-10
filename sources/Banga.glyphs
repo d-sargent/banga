@@ -1,12 +1,6 @@
 {
 .appVersion = "4108";
 .formatVersion = 3;
-DisplayStrings = (
-"ʘˁˤ",
-"Ļ/Lcommaaccent.loclMAH",
-"/Lcommaaccent.loclMAH/Ncommaaccent.loclMAH/lcommaaccent.loclMAH ̦/ncommaaccent.loclMAH/commaaccentcomb.loclMAH",
-"/Cacute.loclPLK  /Nacute.loclPLK  /Oacute.loclPLK  /Sacute.loclPLK  /Zacute.loclPLK  /cacute.loclPLK  /nacute.loclPLK  /oacute.loclPLK  /sacute.loclPLK  /zacute.loclPLK  /acutecomb.loclPLK  /acutecomb.case.loclPLK"
-);
 axes = (
 {
 name = Weight;
@@ -105830,22 +105824,52 @@ unicode = 7506;
 },
 {
 glyphname = thetamod;
-lastChange = "2026-06-14 22:20:34 +0000";
+lastChange = "2026-12-10 22:08:39 +0000";
 layers = (
 {
 layerId = m01;
 shapes = (
 {
-pos = (-15,0);
-ref = zero.numr;
+closed = 1;
+nodes = (
+(306,333,o),
+(361,411,o),
+(361,551,cs),
+(361,691,o),
+(306,769,o),
+(209,769,cs),
+(112,769,o),
+(58,691,o),
+(58,551,cs),
+(58,411,o),
+(112,333,o),
+(209,333,cs)
+);
 },
 {
 closed = 1;
 nodes = (
-(324,531,l),
-(324,572,l),
-(97,572,l),
-(97,531,l)
+(138,369,o),
+(98,434,o),
+(98,551,cs),
+(98,667,o),
+(138,732,o),
+(209,732,cs),
+(280,732,o),
+(320,667,o),
+(320,551,cs),
+(320,434,o),
+(280,369,o),
+(209,369,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(324,534,l),
+(324,569,l),
+(97,569,l),
+(97,534,l)
 );
 }
 );
@@ -105855,8 +105879,38 @@ width = 419;
 layerId = "7F4E18E3-41A5-4521-AA8A-AE39B7B68B38";
 shapes = (
 {
-pos = (-31,0);
-ref = zero.numr;
+closed = 1;
+nodes = (
+(318,333,o),
+(386,417,o),
+(386,551,cs),
+(386,685,o),
+(318,769,o),
+(209,769,cs),
+(100,769,o),
+(32,685,o),
+(32,551,cs),
+(32,417,o),
+(100,333,o),
+(209,333,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(163,429,o),
+(143,466,o),
+(143,551,cs),
+(143,636,o),
+(163,673,o),
+(209,673,cs),
+(255,673,o),
+(275,636,o),
+(275,551,cs),
+(275,466,o),
+(255,429,o),
+(209,429,cs)
+);
 },
 {
 closed = 1;
