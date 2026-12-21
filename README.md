@@ -46,6 +46,7 @@ Mosh pit photos used in promotional graphics taken by:
 
 **December 2026. Version 1.000**
 * Final adjustments in preparation for Google Fonts onboarding
+* All Fontspector Fails corrected
 * Added additional localisation features
 * Verified support for 893 languages through the [Google Fonts Shaperglot tool](https://googlefonts.github.io/shaperglot/)
 
