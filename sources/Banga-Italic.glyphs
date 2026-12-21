@@ -48979,9 +48979,15 @@ metricRight = Auto;
 },
 {
 glyphname = L_periodcentered.loclCAT;
-lastChange = "2026-06-14 22:48:42 +0000";
+lastChange = "2026-12-21 02:20:44 +0000";
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+pos = (581,0);
+}
+);
 layerId = "B4C75F88-655D-485D-8998-9EA9ADCD3C4A";
 shapes = (
 {
@@ -48991,6 +48997,12 @@ ref = Ldot;
 width = 619;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (604,0);
+}
+);
 layerId = "A9EED669-7C58-48A5-820B-2329F31EDE9C";
 shapes = (
 {
@@ -130613,9 +130625,15 @@ unicode = 64258;
 },
 {
 glyphname = l_periodcentered.loclCAT;
-lastChange = "2026-06-14 22:48:42 +0000";
+lastChange = "2026-12-21 02:20:32 +0000";
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+pos = (235,0);
+}
+);
 layerId = "B4C75F88-655D-485D-8998-9EA9ADCD3C4A";
 shapes = (
 {
@@ -130625,6 +130643,12 @@ ref = ldot;
 width = 274;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (435,0);
+}
+);
 layerId = "A9EED669-7C58-48A5-820B-2329F31EDE9C";
 shapes = (
 {
@@ -174520,7 +174544,7 @@ unicode = 9675;
 },
 {
 glyphname = dottedCircle;
-lastChange = "2026-12-20 02:56:34 +0000";
+lastChange = "2026-12-21 02:18:02 +0000";
 layers = (
 {
 anchors = (
@@ -174529,8 +174553,20 @@ name = bottom;
 pos = (310,0);
 },
 {
+name = center;
+pos = (349,275);
+},
+{
+name = ogonek;
+pos = (408,5);
+},
+{
 name = top;
 pos = (388,550);
+},
+{
+name = topright;
+pos = (563,550);
 }
 );
 layerId = "B4C75F88-655D-485D-8998-9EA9ADCD3C4A";
@@ -174817,8 +174853,20 @@ name = bottom;
 pos = (294,1);
 },
 {
+name = center;
+pos = (335,284);
+},
+{
+name = ogonek;
+pos = (394,6);
+},
+{
 name = top;
 pos = (374,572);
+},
+{
+name = topright;
+pos = (562,572);
 }
 );
 layerId = "A9EED669-7C58-48A5-820B-2329F31EDE9C";
@@ -208253,7 +208301,7 @@ unicode = 712;
 },
 {
 glyphname = dirham;
-lastChange = "2026-12-06 23:30:45 +0000";
+lastChange = "2026-12-21 02:18:48 +0000";
 layers = (
 {
 background = {
@@ -208478,6 +208526,7 @@ width = 869;
 );
 metricLeft = "=O*0.5";
 metricRight = "=O*0.5";
+unicode = 8387;
 },
 {
 glyphname = yogonek;

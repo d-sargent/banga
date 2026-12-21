@@ -36540,9 +36540,15 @@ metricRight = Auto;
 },
 {
 glyphname = L_periodcentered.loclCAT;
-lastChange = "2026-06-14 22:20:33 +0000";
+lastChange = "2026-12-21 02:20:55 +0000";
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+pos = (620,0);
+}
+);
 layerId = m01;
 shapes = (
 {
@@ -36552,6 +36558,12 @@ ref = Ldot;
 width = 619;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (641,0);
+}
+);
 layerId = "7F4E18E3-41A5-4521-AA8A-AE39B7B68B38";
 shapes = (
 {
@@ -103818,9 +103830,15 @@ unicode = 64258;
 },
 {
 glyphname = l_periodcentered.loclCAT;
-lastChange = "2026-11-12 07:27:25 +0000";
+lastChange = "2026-12-21 02:21:05 +0000";
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+pos = (272,0);
+}
+);
 layerId = m01;
 shapes = (
 {
@@ -103830,6 +103848,12 @@ ref = ldot;
 width = 272;
 },
 {
+anchors = (
+{
+name = caret_1;
+pos = (485,0);
+}
+);
 layerId = "7F4E18E3-41A5-4521-AA8A-AE39B7B68B38";
 shapes = (
 {
@@ -135754,7 +135778,7 @@ unicode = 9675;
 },
 {
 glyphname = dottedCircle;
-lastChange = "2026-12-20 02:54:57 +0000";
+lastChange = "2026-12-21 02:17:28 +0000";
 layers = (
 {
 anchors = (
@@ -135763,8 +135787,20 @@ name = bottom;
 pos = (349,0);
 },
 {
+name = center;
+pos = (349,275);
+},
+{
+name = ogonek;
+pos = (446,5);
+},
+{
 name = top;
 pos = (349,550);
+},
+{
+name = topright;
+pos = (537,550);
 }
 );
 layerId = m01;
@@ -136051,8 +136087,20 @@ name = bottom;
 pos = (334,1);
 },
 {
+name = center;
+pos = (334,286);
+},
+{
+name = ogonek;
+pos = (434,6);
+},
+{
 name = top;
 pos = (334,572);
+},
+{
+name = topright;
+pos = (537,550);
 }
 );
 layerId = "7F4E18E3-41A5-4521-AA8A-AE39B7B68B38";
